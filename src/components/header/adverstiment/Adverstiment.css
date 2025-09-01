@@ -1,0 +1,19 @@
+#ads-top {
+    width: 100%;
+    height: 3.7rem;
+    cursor: pointer;
+    object-fit: cover;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+}
+@media(max-width:1095px) {
+    #ads-top {
+        z-index: 10000 !important;
+    }
+}
+@media(max-width:992px) {
+.ads-top {
+    width: 100% !important;
+}
+}

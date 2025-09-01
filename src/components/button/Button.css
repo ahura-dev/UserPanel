@@ -1,0 +1,16 @@
+.click_button {
+    border:0.5px solid var( --button-color);
+    background-color: var( --button-color);
+    color: #ffffff !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    border-radius: 7px;
+    font-size: 12px;
+}
+@media(max-width:1184px) {
+   .click_button {
+    font-size: 8px !important;
+   }
+}

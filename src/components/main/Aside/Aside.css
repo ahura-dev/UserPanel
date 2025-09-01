@@ -1,0 +1,118 @@
+.aside {
+  height: auto;
+  border: 1px solid #e0e0e2;
+  border-radius: 7px;
+  margin-left: 1rem;
+  padding: 1.3rem;
+}
+.aside h2 {
+  color: rgb(35, 37, 78) !important;
+  font-size: 18px;
+  font-weight: 700;
+}
+.aside p {
+  color: 14px;
+  color: rgb(161, 163, 168);
+}
+/* ... */
+.pro-edit,
+.pro-wallet,
+.pro-digi {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+.edit-number {
+  display: flex;
+  align-items: center;
+}
+.edit-num {
+  color: #19bfd3;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+/* ... */
+
+.wallet-money h2 {
+  color: rgb(0, 0, 0);
+  font-size: 14px;
+  font-weight: 400;
+}
+.blue-icon {
+  color: rgb(25, 191, 211) !important;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.edit-wallet p {
+  font-size: 12.5px;
+  color: rgb(35, 37, 78);
+  font-weight: 700;
+}
+
+/* .................... */
+.pro-digi {
+  border-bottom: 1px solid #f0f0f1;
+  margin-bottom: 0.5rem;
+}
+.digi-mission h2 {
+  color: rgb(0, 0, 0);
+  font-size: 14px;
+  font-weight: 400;
+}
+.edit-digi p {
+  font-size: 12.5px;
+  color: rgb(35, 37, 78);
+  font-weight: 700;
+  margin-bottom: 2.7rem;
+}
+/* ............... */
+@media(max-width:360px) {
+  .content{
+   margin-top: -10rem !important;
+  }
+  .name-number h2{
+    font-size: 13px !important;
+  }
+   .wallet-money h2 {
+    font-size: 13px !important;
+   } 
+   .digi-mission h2 {
+    font-size: 13px !important;
+   }
+
+  .name-number p  {
+    font-size: 11px !important;
+  }
+  .blue-icon {
+    font-size: 10px !important;
+  }
+  .listMission a {
+    font-size: 10px !important;
+  }
+  .listMission img {
+    width: 15px !important;
+    height: 15px !important;
+  }
+  .order-line h2 {
+    font-size: 11px !important;
+  }
+  .order-line p {
+    font-size: 11px !important;
+  }
+  .order-panel img {
+    width: 35px !important;
+    height: 35px !important;
+  }
+  .detail p {
+    font-size: 11px !important;
+  }
+  .section {
+    margin-top: -5rem !important;
+  }
+  #card img {
+    width: 100px !important;
+    height: 100px;
+  }
+}

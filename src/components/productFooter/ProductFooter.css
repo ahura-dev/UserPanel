@@ -1,0 +1,25 @@
+.product_services {
+ background-color: transparent !important;
+    height: auto;
+    width: 100% !important;
+
+
+}
+.img-express {
+    width:42px;
+    height: 42px;
+    margin-left: 7px;
+}
+.font-express {
+    color: #a1a3a8;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+.product-services a {
+    cursor: pointer;
+}
+/* @media(max-width:992px) {
+    .product_services  {
+        display: none !important;
+    }
+} */

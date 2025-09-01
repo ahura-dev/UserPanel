@@ -1,0 +1,17 @@
+.img-card {
+  height: 200px;
+}
+.card {
+  z-index: -10;
+  width: 17rem;
+  height: 28rem;
+}
+/* .text-truncate {
+    width: 170px;
+} */
+
+.red_button {
+  left: 0;
+  bottom: 0 !important;
+  position: absolute;
+}

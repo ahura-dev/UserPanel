@@ -1,0 +1,16 @@
+.dropdownItem {
+  width: 100% !important;
+  display: flex;
+  list-style: none;
+  margin: 10px 0;
+  align-items: center;
+  line-height: 2rem;
+}
+.dropdownItem a {
+  font-size: 13px;
+}
+.dropdownItem img {
+  max-width: 25px;
+  width: 48px;
+  margin-left: 10px;
+}

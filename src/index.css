@@ -1,0 +1,40 @@
+@font-face {
+    font-family: 'IRANYekan';
+    src: url('./fonts//IRANYekan-Regular.ttf') ;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'IRANYekan';
+    text-decoration: none !important;
+    list-style: none !important;
+    direction: rtl;
+}
+:root {
+    --active-blue:rgb(25, 191, 211);
+    --button-color:rgb(239, 64, 86);
+    --title-color:rgb(12, 12, 12);
+    --menu-color:rgb(98, 102, 109);
+    --icon-color:rgb(0, 0, 0);
+    --list-aside:rgb(63, 64, 100);
+    --placeholder-color:#a1a3a8;
+    --combination-color: #c0c2c5;
+    --green-select-color: #00a049;
+}
+::-webkit-scrollbar {
+    scrollbar-width: thin;
+    width: 7px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: #e0e0e2;
+    border-radius: 2px;
+  }
+  
+@media(max-width:768px) {
+    #ads-top {
+        display: none !important;
+    }
+}

@@ -1,0 +1,267 @@
+.active {
+  width: 100%;
+  position: fixed;
+  top: 8.2rem;
+  transition: 0.3s linear;
+  display: flex;
+  justify-content: stretch;
+  align-items: center !important;
+  background-color: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 5px -1px rgba(0, 0, 0, 0.08);
+z-index: 1000;
+}
+.hidden {
+  width: 100%;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 5px -1px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: -80px;
+  transition: 0.3s linear;
+  z-index: -10000;
+}
+
+/* ............................... */
+.listItems {
+  width: 100%;
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 1rem;
+}
+/* ..............DROPDOWN...... */
+
+.dropbtn {
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+.dropdown-content {
+  width: 600px;
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  margin-top: 0.2rem;
+  right: 0;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  border-radius: 0.2rem;
+  line-height: 1.4rem;
+}
+.dropdown-content .dropdown-header {
+  width: 100%;
+  padding: 16px;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.title-font {
+  font-size: 0.9rem;
+  color: #424750;
+  display: flex;
+}
+.title-1 {
+  border-bottom: 2px solid var(--button-color);
+  width: 15%;
+}
+.title-font:hover {
+  color: var(--button-color);
+}
+.content-font,
+.model-font {
+  font-size: 0.8rem;
+  color: rgba(0, 0, 0, 0.7);
+  font-weight: 500;
+}
+.content-font:hover {
+  color: var(--button-color);
+  font-weight: 600;
+}
+.model-font:hover {
+  color: var(--button-color);
+  font-weight: 600;
+}
+hr {
+  color: rgba(0, 0, 0, 0.4);
+  width: 65%;
+}
+
+@media (max-width: 570px) {
+  .dropbtn,
+  .font-1 {
+    display: none !important;
+  }
+}
+/* ..............DROPDOWN...... */
+.line-2 {
+  display: flex;
+  width: 0.01rem;
+  height: 1.1rem;
+  background-color: #e0e0e2;
+  align-items: center;
+}
+.font-1 {
+  display: flex;
+  font-size: 0.8rem;
+  align-items: center;
+  margin: 0;
+  line-height: 2rem;
+}
+.font-2 {
+  display: flex;
+  font-size: 0.7rem;
+  align-items: center;
+  margin: 0;
+}
+
+/* ................ */
+
+.font-2 {
+  border: none;
+  position: relative;
+}
+.font-2:hover {
+  border: none;
+}
+.font-2::after {
+  content: "";
+  position: absolute;
+  width: 0px;
+  height: 2px;
+  left: 50%;
+  bottom: -5px;
+  background-color: red;
+  transition: all ease-in-out 0.2s;
+}
+.font-2:hover::after {
+  width: 100%;
+  left: 0;
+}
+
+/* ................ */
+.listItems ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  margin: 0;
+}
+
+.listItems li {
+  display: flex;
+  margin-left: 1rem;
+  margin-right: 0.5rem;
+  cursor: pointer;
+}
+.list-icon {
+  font-size: large;
+  display: flex;
+  color: #a1a3a8;
+  margin-left: 0.3rem;
+}
+
+/* .........BURGER MENU........ */
+.icon-burger {
+  display: none;
+  cursor: pointer;
+  margin-right: auto;
+  color: #a1a3a8;
+  font-size: 24px;
+}
+/* ...................... */
+.location {
+  display: flex;
+  margin-right: auto;
+  align-items: center;
+  font-size: 12px;
+  gap: 3px;
+  cursor: pointer;
+}
+.location_outline {
+  width: 18px;
+  height: 18px;
+
+}
+/* ...................  query.............. */
+
+@media(max-width:1095px) {
+ 
+  .dropdown, .line-2, .font-1 {
+    display: none !important;
+  }
+  .active {
+   height: 2.3rem;
+  }
+  .icon-burger {
+    display: block;
+    margin-right: 10px;
+  }
+  .nav-link {
+    flex-direction: column;
+    justify-content: space-evenly;
+    background-color: #ffffff;
+    position: absolute;
+    width: 100% !important;
+    height: 65vh;
+    top: -800px;
+    right: 0;
+    z-index: -10000 !important;
+    transition: all 0.7s;
+    border: none;
+  }
+  .nav-link.active {
+    top: 100% !important;
+    transition: all 0.7s ease-in;
+  }
+  
+
+
+
+
+
+
+
+ 
+}
+
+
+@media(max-width:768px) {
+  .profile-container, .line {
+    display: none;
+  }
+  .nav {
+    top: 0 !important;
+  }
+.active {
+  margin-top: -3.7rem;
+}
+.nav-link  {
+  height: 75vh;
+}
+}
+
+@media(max-width:576px) {
+  .shop-icon {
+    display: none;
+  }
+  .logo-img  {
+  width: 100px;
+  height: 30px;
+  }
+  .search {
+  position: absolute;
+  left: 0; 
+margin-left: 30px;
+  }
+  
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,132 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+.heading {
+  width: 100% ;
+  height: auto;
+  border: 1px solid #e0e0e2;
+  border-radius: 7px;
+  margin-bottom: 1.3rem;
+  padding: 1.3rem;
+  
+}
+.order-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center !important;
+}
+.order-line h2 {
+  color: rgb(35, 37, 78) !important;
+  font-size: 1.125rem;
+  font-weight: 700;
+  position: relative;
+}
+.order-line h2::before {
+  content: "";
+  background: rgb(239, 57, 78);
+  width: 85px;
+  height: 2px;
+  position: absolute;
+  bottom: -10px;
+}
+
+.order-line p {
+  color: rgb(25, 191, 211);
+  font-size: 12px;
+  cursor: pointer;
+}
+.order-line i {
+  margin-right: 7px;
+}
+.order-panel {
+  margin-top: 2.3rem;
+}
+
+.recently {
+  height: auto;
+}
+.detail {
+  margin-right: 13px;
+}
+.recently img {
+  margin-right: 10px;
+  width: 64px;
+  height: 64px;
+}
+.detail p:first-child {
+  color: rgb(63, 64, 100);
+  font-size: 14px;
+  font-weight: 700;
+}
+.detail p {
+  color: rgb(63, 64, 100);
+  font-size: 10.5px;
+  font-weight: 700;
+}
+@media (max-width: 992px) {
+  .recently {
+    width: 100% !important;
+  }
+  .section {
+    margin-top: -6rem !important;
+  }
+}
+@media(max-width:768px) {
+  .order-panel {
+    width: 100%;
+    flex-direction: column;
+  }
+  .recently {
+    justify-content: space-between;
+  }
+  .order-line h2 {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 576px) {
+  .order-panel {
+    width: 100%;
+    flex-direction: column;
+  }
+  .recently {
+    justify-content: space-between;
+  }
+  .order-line h2 {
+    font-size: 1rem;
+  }
+}
+@media(max-width:347px) {
+  .listMission a {
+    font-size: 7px !important;
+  }
+  .detail p {
+    font-size: 7px !important;
+  }
+}
+
+/* .............. */
+.product-image {
+  width: 150px;
+  height: 150px;
+}
+.article {
+width: 100% ;
+height: auto;
+border: 1px solid #e0e0e2;
+border-radius: 7px;
+
+margin-bottom: 1.3rem;
+padding: 1.3rem 1.3rem 0 1.3rem;
+}
+.react-multi-carousel-list  {
+  flex-direction: row-reverse;
+  margin-top: 1.3rem;
+
+}
+#card {
+  height: auto;
+  border: none;
+  align-items: center;
+}

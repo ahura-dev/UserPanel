@@ -1,0 +1,9 @@
+.store {
+  /* border: 1px solid black; */
+  height: auto;
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  z-index: -1000;
+  margin-top: 180px !important;
+}

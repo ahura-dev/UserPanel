@@ -1,0 +1,34 @@
+@media(max-width:1095px) {
+    .nav_bottom {
+
+        position: fixed;
+        width: 100% !important;
+        height: auto;
+        background-color: aqua;
+        bottom: 0 !important;
+        left: 0;
+        z-index: 1000;
+        border-top: 1px solid #f0f0f1;
+        box-shadow: 0 2px 5px -1px rgba(0, 0, 0, 0.08);
+      }
+      .nav_bottom span {
+        color: #81858b;
+        font-size: 0.7rem;
+      }
+      .bottom_icon {
+        width: 24px;
+        height: 24px;
+        color: #81858b;
+        margin-bottom: 2px;
+      }
+}
+@media(max-width:360px) {
+  .bottom_icon {
+    width: 20px;
+    height: 20px;
+  }
+  .nav_bottom span {
+    font-size: 10px;
+  }
+
+}
